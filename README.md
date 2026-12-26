@@ -58,67 +58,67 @@ The global **payment processing & hosted checkout** market is estimated at **$12
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo Community eCommerce & Payment Providers (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community eCommerce & Payment Providers (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   LGPL-3.0 modular open-source ERP and online storefront offering one-page express checkout, SEPA/Stripe/Adyen/Razorpay connectors, automated tax calculation, and customer portals.
 
-- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   Apache-2.0 open-source Rust payment switch and orchestration platform by Juspay featuring a unified drop-in Web/Mobile Checkout SDK (`HyperCheckout`), 50+ payment processors, intelligent routing, and PCI-compliant card vaulting.
 
-- **[Medusa (`medusajs/medusa`)](https://github.com/medusajs/medusa)** [![GitHub stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
+- **[Medusa (`medusajs/medusa`)](https://github.com/medusajs/medusa)** [![GitHub_Stars](https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white)](https://github.com/medusajs/medusa/stargazers)  
   MIT-licensed modular Node.js/TypeScript headless commerce engine featuring multi-region cart/checkout workflows, tax providers, and extensible payment plugins (Stripe, PayPal, Adyen, Razorpay).
 
-- **[Bagisto (`bagisto/bagisto`)](https://github.com/bagisto/bagisto)** [![GitHub stars](https://img.shields.io/github/stars/bagisto/bagisto?style=social&color=white)](https://github.com/bagisto/bagisto/stargazers)  
+- **[Bagisto (`bagisto/bagisto`)](https://github.com/bagisto/bagisto)** [![GitHub_Stars](https://img.shields.io/github/stars/bagisto/bagisto?style=social&color=white)](https://github.com/bagisto/bagisto/stargazers)  
   MIT-licensed open-source Laravel and Vue e-commerce platform offering one-page guest/registered checkout, multi-currency support, and global/regional payment gateway extensions.
 
-- **[Saleor (`saleor/saleor`)](https://github.com/saleor/saleor)** [![GitHub stars](https://img.shields.io/github/stars/saleor/saleor?style=social&color=white)](https://github.com/saleor/saleor/stargazers)  
+- **[Saleor (`saleor/saleor`)](https://github.com/saleor/saleor)** [![GitHub_Stars](https://img.shields.io/github/stars/saleor/saleor?style=social&color=white)](https://github.com/saleor/saleor/stargazers)  
   BSD-3-Clause high-performance GraphQL-first open-source commerce platform offering customizable checkout apps, multi-currency pricing, and drop-in payment app integrations.
 
-- **[Spree Commerce (`spree/spree`)](https://github.com/spree/spree)** [![GitHub stars](https://img.shields.io/github/stars/spree/spree?style=social&color=white)](https://github.com/spree/spree/stargazers)  
+- **[Spree Commerce (`spree/spree`)](https://github.com/spree/spree)** [![GitHub_Stars](https://img.shields.io/github/stars/spree/spree?style=social&color=white)](https://github.com/spree/spree/stargazers)  
   BSD-3-Clause mature Ruby on Rails headless and full-stack commerce platform featuring customizable multi-step checkout pipelines and broad payment gateway integrations.
 
-- **[Lago (`getlago/lago`)](https://github.com/getlago/lago)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+- **[Lago (`getlago/lago`)](https://github.com/getlago/lago)** [![GitHub_Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
   AGPL-3.0 open-source metering and usage-based billing API featuring customer checkout portals, Stripe/Adyen/GoCardless payment connectors, taxes, and automated PDF invoices.
 
-- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja (`invoiceninja/invoiceninja`)](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Elastic-licensed open-source invoicing and client payment portal supporting hosted one-click payment links across 40+ gateways (Stripe, PayPal, Razorpay, Mollie, Square, GoCardless).
 
-- **[WooCommerce (`woocommerce/woocommerce`)](https://github.com/woocommerce/woocommerce)** [![GitHub stars](https://img.shields.io/github/stars/woocommerce/woocommerce?style=social&color=white)](https://github.com/woocommerce/woocommerce/stargazers)  
+- **[WooCommerce (`woocommerce/woocommerce`)](https://github.com/woocommerce/woocommerce)** [![GitHub_Stars](https://img.shields.io/github/stars/woocommerce/woocommerce?style=social&color=white)](https://github.com/woocommerce/woocommerce/stargazers)  
   GPL-3.0 world's most widely deployed open-source e-commerce checkout platform featuring block-based customizable checkout flows, Express Apple/Google Pay, and hundreds of local payment plugins.
 
-- **[Polar (`polarsource/polar`)](https://github.com/polarsource/polar)** [![GitHub stars](https://img.shields.io/github/stars/polarsource/polar?style=social&color=white)](https://github.com/polarsource/polar/stargazers)  
+- **[Polar (`polarsource/polar`)](https://github.com/polarsource/polar)** [![GitHub_Stars](https://img.shields.io/github/stars/polarsource/polar?style=social&color=white)](https://github.com/polarsource/polar/stargazers)  
   Apache-2.0 open-source monetization and hosted checkout platform built for developers and open-source maintainers selling software subscriptions, digital downloads, and license keys.
 
-- **[PrestaShop (`PrestaShop/PrestaShop`)](https://github.com/PrestaShop/PrestaShop)** [![GitHub stars](https://img.shields.io/github/stars/PrestaShop/PrestaShop?style=social&color=white)](https://github.com/PrestaShop/PrestaShop/stargazers)  
+- **[PrestaShop (`PrestaShop/PrestaShop`)](https://github.com/PrestaShop/PrestaShop)** [![GitHub_Stars](https://img.shields.io/github/stars/PrestaShop/PrestaShop?style=social&color=white)](https://github.com/PrestaShop/PrestaShop/stargazers)  
   OSL-3.0 open-source e-commerce solution with a modular checkout pipeline, built-in multi-currency/tax rules, and a vast ecosystem of local and global payment modules.
 
-- **[Sylius (`Sylius/Sylius`)](https://github.com/Sylius/Sylius)** [![GitHub stars](https://img.shields.io/github/stars/Sylius/Sylius?style=social&color=white)](https://github.com/Sylius/Sylius/stargazers)  
+- **[Sylius (`Sylius/Sylius`)](https://github.com/Sylius/Sylius)** [![GitHub_Stars](https://img.shields.io/github/stars/Sylius/Sylius?style=social&color=white)](https://github.com/Sylius/Sylius/stargazers)  
   MIT-licensed Symfony/PHP headless and full-stack e-commerce platform with clean, state-machine-driven checkout customization.
 
-- **[BTCPay Server (`btcpayserver/btcpayserver`)](https://github.com/btcpayserver/btcpayserver)** [![GitHub stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers)  
+- **[BTCPay Server (`btcpayserver/btcpayserver`)](https://github.com/btcpayserver/btcpayserver)** [![GitHub_Stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers)  
   MIT-licensed self-hosted payment processor providing hosted checkout pages, Shopify/WooCommerce plugins, and instant Bitcoin/Lightning Network settlement with zero third-party fees.
 
-- **[Omnipay (`thephpleague/omnipay`)](https://github.com/thephpleague/omnipay)** [![GitHub stars](https://img.shields.io/github/stars/thephpleague/omnipay?style=social&color=white)](https://github.com/thephpleague/omnipay/stargazers)  
+- **[Omnipay (`thephpleague/omnipay`)](https://github.com/thephpleague/omnipay)** [![GitHub_Stars](https://img.shields.io/github/stars/thephpleague/omnipay?style=social&color=white)](https://github.com/thephpleague/omnipay/stargazers)  
   MIT-licensed framework-agnostic multi-gateway payment processing library for PHP standardizing hosted redirect and direct API checkouts across Stripe, PayPal, Adyen, and Braintree.
 
-- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Apache-2.0 enterprise-grade open-source subscription billing and payments platform supporting hosted checkout plugins, multi-gateway routing, automated dunning, and double-entry ledgers.
 
-- **[Shopware (`shopware/shopware`)](https://github.com/shopware/shopware)** [![GitHub stars](https://img.shields.io/github/stars/shopware/shopware?style=social&color=white)](https://github.com/shopware/shopware/stargazers)  
+- **[Shopware (`shopware/shopware`)](https://github.com/shopware/shopware)** [![GitHub_Stars](https://img.shields.io/github/stars/shopware/shopware?style=social&color=white)](https://github.com/shopware/shopware/stargazers)  
   MIT-licensed API-first open-source commerce platform featuring customizable one-page checkouts, rule-based promotions, and native payment provider integrations.
 
-- **[Payum (`Payum/Payum`)](https://github.com/Payum/Payum)** [![GitHub stars](https://img.shields.io/github/stars/Payum/Payum?style=social&color=white)](https://github.com/Payum/Payum/stargazers)  
+- **[Payum (`Payum/Payum`)](https://github.com/Payum/Payum)** [![GitHub_Stars](https://img.shields.io/github/stars/Payum/Payum?style=social&color=white)](https://github.com/Payum/Payum/stargazers)  
   MIT-licensed PHP payment abstraction library providing unified hosted checkout capture, authorization, recurring payment tokens, and security wrappers across dozens of gateways.
 
-- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   Apache-2.0 programmable double-entry financial ledger for pairing hosted checkout flows with deterministic marketplace split payments and escrow holds.
 
-- **[Blnk (`blnkfinance/blnk`)](https://github.com/blnkfinance/blnk)** [![GitHub stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
+- **[Blnk (`blnkfinance/blnk`)](https://github.com/blnkfinance/blnk)** [![GitHub_Stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
   Apache-2.0 open-source developer-first ledger for managing wallets, balances, escrow, and multi-party checkout settlements.
 
-- **[Adyen Web (`adyen/adyen-web`)](https://github.com/adyen/adyen-web)** [![GitHub stars](https://img.shields.io/github/stars/adyen/adyen-web?style=social&color=white)](https://github.com/adyen/adyen-web/stargazers)  
+- **[Adyen Web (`adyen/adyen-web`)](https://github.com/adyen/adyen-web)** [![GitHub_Stars](https://img.shields.io/github/stars/adyen/adyen-web?style=social&color=white)](https://github.com/adyen/adyen-web/stargazers)  
   MIT-licensed official Adyen Drop-in and Web Components SDK for embedding localized, PCI-compliant checkout UIs into web applications.
 
-- **[ERPNext & Frappe Webshop (`frappe/webshop`)](https://github.com/frappe/webshop)** [![GitHub stars](https://img.shields.io/github/stars/frappe/webshop?style=social&color=white)](https://github.com/frappe/webshop/stargazers)  
+- **[ERPNext & Frappe Webshop (`frappe/webshop`)](https://github.com/frappe/webshop)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/webshop?style=social&color=white)](https://github.com/frappe/webshop/stargazers)  
   GPL-3.0 open-source e-commerce storefront and checkout engine tightly integrated with ERPNext inventory, Razorpay/Stripe/PayPal gateways, and double-entry accounting.
 
 - **[OpenFisca (`openfisca/openfisca-core`)](https://github.com)** and **[Invopop GOBL (`invopop/gobl`)](https://github.com)** for calculating localized VAT/GST sales taxes and generating compliant post-checkout e-invoices.
